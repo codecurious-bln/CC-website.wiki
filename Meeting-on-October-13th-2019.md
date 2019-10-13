@@ -1,5 +1,3 @@
-# Welcome to the CC-website wiki!
-
 This is one of the first orga meetings discussing the website.
 
 ## The pages we need:
